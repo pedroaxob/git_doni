@@ -7,6 +7,7 @@ export default function App() {
     {id:'1',titulo:"Aprender Git"},
     {id:'2',titulo:"Aprender a fazer commit"},
     {id:'3',titulo:"Aprender utilizar o GitHub"},
+    {id:'4',titulo:"Fazer Git Clone"}
 
   ]
 
@@ -20,7 +21,6 @@ export default function App() {
     data={tarefas}
     keyExtractor={(item)=>item.id}
     renderItem={({item})=>(
-
       <text style={{color:'white'}}>{item.titulo}</text>
     )}
     
@@ -41,5 +41,13 @@ const styles = StyleSheet.create({
     fontWeight:'bold',
     color:'white',
     marginBottom:20
+  },
+  item:{
+    color: "white",
+    fontSize: 30,
+    borderRadius: 12,
+    backgroundColor: 'white',
+    margin: '20',
+    padding: '10'
   }
 });
